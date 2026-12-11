@@ -6,5 +6,6 @@ public class Main {
         System.out.println("Hello World");
         System.out.println("Hi");
         System.out.printf("holla");
+        int a = 0;
     }
 }

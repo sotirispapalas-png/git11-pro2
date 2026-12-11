@@ -9,5 +9,6 @@ public class Main {
         System.out.printf("holla");
         int a = 0;
         int b = 0;
+        int c = 0;
     }
 }

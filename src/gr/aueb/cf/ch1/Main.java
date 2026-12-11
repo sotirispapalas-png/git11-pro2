@@ -8,5 +8,6 @@ public class Main {
         System.out.println("Geia");
         System.out.printf("holla");
         int a = 0;
+        int b = 0;
     }
 }

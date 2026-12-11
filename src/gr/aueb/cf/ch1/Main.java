@@ -11,5 +11,6 @@ public class Main {
         int b = 0;
         int c = 0;
         String A = "A";
+        String B = "B";
     }
 }
